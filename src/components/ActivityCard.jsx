@@ -51,7 +51,7 @@ function ActivityCard({
         );
     }
 
-    // Display error message if API fails
+    // Display error message if API fails or doesn't return any data
     if (isError) {
         return (
             <div className="activity-card activity-error">
