@@ -19,7 +19,7 @@
 }
 
 .generate-button:hover {
-    background-color: #444444;
+    background-color: var(--button-hover-bg);
 }
 
 /* Media queries */
