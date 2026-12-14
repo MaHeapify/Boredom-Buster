@@ -1,0 +1,42 @@
+.generate-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 30px auto 0;
+    width: 100%;
+    max-width: 1200px;
+    padding: 16px 32px;
+    background-color: var(--text-color);
+    color: var(--card-bg);
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.generate-button:hover {
+    background-color: #444444;
+}
+
+/* Media queries */
+@media (max-width: 768px) {
+    .generate-button {
+        width: calc(100% - 48px);
+        max-width: 520px;
+        margin-top: 24px;
+        padding: 15px 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .generate-button {
+        width: calc(100% - 32px);
+        padding: 14px 20px;
+        font-size: 15px;
+        border-radius: 10px;
+    }
+}

@@ -1,0 +1,44 @@
+* {
+    box-sizing: border-box;
+}
+
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--bg-color);
+    color: var(--text-color);
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+/* Light mode */
+.app-container.light {
+    --bg-color: #FFFFFF;
+    --text-color: #222222;
+    --secondary-text: #666666;
+    --card-bg: #FFFFFF;
+    --border-color: #EEEEEE;
+}
+
+/* Dark mode */
+.app-container.dark {
+    --bg-color: #121212;
+    --text-color: #FFFFFF;
+    --secondary-text: #AAAAAA;
+    --card-bg: #1E1E1E;
+    --border-color: #333333;
+
+    color-scheme: dark;
+}
+
+/* Footer */
+.app-footer {
+    margin-top: auto;
+    padding: 24px;
+    text-align: center;
+    color: var(--secondary-text);
+}
