@@ -10,6 +10,8 @@ Boredom Buster is a web application built using React and JavaScript that helps 
 
 Users can select an activity type, set their budget, and choose the number of participants to generate an activity that matches their preferences.
 
+Check out the website: [https://boredom-bust.netlify.app/](https://boredom-bust.netlify.app/)
+
 ## Features
 
 * Select preferred activity type.
