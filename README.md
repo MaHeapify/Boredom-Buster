@@ -41,7 +41,9 @@ It uses API parameters such as activity type, price, and number of participants 
 
 ```text
 boredom-buster-app/
+├── README/
 ├── public/
+│   └── images/
 ├── src/
 │   ├── components/
 │   │   ├── ActivityCard.jsx
@@ -52,11 +54,15 @@ boredom-buster-app/
 │   │   ├── GenerateButton.css
 │   │   ├── Header.jsx
 │   │   ├── Header.css
-│   │   └── MainContent.jsx
+│   │   ├── MainContent.jsx
+│   │   └── MainContent.css
 │   ├── App.jsx
 │   ├── App.css
 │   ├── index.css
 │   └── main.jsx
+├── LICENSE
+├── README.md
+├── eslint.config.js
 ├── index.html
 ├── package.json
 └── vite.config.js
